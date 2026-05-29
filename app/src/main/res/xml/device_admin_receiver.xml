@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device-admin>
+    <uses-policies>
+        <!-- No specific policies needed for just setApplicationHidden, but good to have the file -->
+    </uses-policies>
+</device-admin>
